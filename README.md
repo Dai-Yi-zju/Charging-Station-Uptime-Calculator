@@ -31,20 +31,7 @@ The program performs three core tasks:
 
 ---
 
-# 📂 File Structure
 
-Project Root/
-├── solve.h # Data structures & function declarations
-├── solve.cpp # Core algorithm implementation
-├── main.cpp # Program entry point
-├── test_solve.cpp # Unit tests
-├── input_1.txt # Test input 1
-├── input_2.txt # Test input 2
-├── input_1_expected_stdout.txt # Expected output 1
-├── input_2_expected_stdout.txt # Expected output 2
-└── README.md # Project documentation
-
----
 
 # ⚙️ Compilation Instructions
 
